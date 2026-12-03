@@ -1208,9 +1208,9 @@
       },
       {
         "tier": "4. Trọn bộ 6 bảng Parquet xuất bản trên Hugging Face (38 phân mảnh)",
-        "bytes": 4207534396,
-        "gib": 3.9186,
-        "note": "Gồm papers (3,52 MiB), references (74,23 MiB), 3 bảng M2 (3,84 GiB) và predictions (4,06 MiB)."
+        "bytes": 4209114060,
+        "gib": 3.92,
+        "note": "Gồm papers (3,52 MiB), references (74,23 MiB), 3 bảng M2 (3,84 GiB) và predictions (5,56 MiB)."
       },
       {
         "tier": "5. Đỉnh đĩa không gian làm việc tạm thời lúc chạy M2 trên Colab CPU (phiên TUAN)",

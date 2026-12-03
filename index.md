@@ -19,7 +19,7 @@ Báo cáo này trình bày thiết kế hệ thống, kết quả kiểm toán d
 | Tổng số phiên bản và nguồn đã kiểm toán (M1) | 41.487 / 41.498 | 38.554 bản có TeX (92,91%); 2.764 bản chỉ có PDF hoặc thiếu `.tex`; 169 bản HTTP 404 |
 | Giảm dung lượng nhờ lọc tệp nhị phân khi giải nén | -89,30% | Trung bình từ 9.944.811,28 byte xuống 1.064.255,92 byte/bài; kho nguồn sạch 22,72 GiB |
 | Mạng lưới trích dẫn M1 (`working` / `references`) | 976.351 / 456.149 | 0 trích dẫn mồ côi; trung bình 38,92 trích dẫn/bài trên 24.277 bài S2 xác minh |
-| Hiệu năng trình thu thập M1 trên Colab CPU-only | 8,06 - 8,35 giây/bài | Đỉnh bộ nhớ RAM 1.227,73 MiB (trung bình gia quyền 765,02 MiB); khám phá danh mục 2.094,9 giây |
+| Hiệu năng trình thu thập M1 trên Colab CPU-only | 8,06 - 8,35 giây/bài | Đỉnh bộ nhớ RAM 1.227,73 MiB (trung bình gia quyền 686,54 MiB); khám phá danh mục 2.094,9 - 2.141,0 giây |
 | Kết quả phân tích cây cấu trúc M2 trên nguồn TeX | 37.528 / 38.554 | 33.025 bản `success` (85,66%) và 4.503 bản `partial` (11,68%), tổng cộng 97,34% dựng được cây |
 | Quy mô 3 bảng M2 sau khử trùng xuyên phiên bản | 38.715.592 dòng | `elements`: 15.006.000 (-35,04%); `hierarchy`: 22.532.299; `bibtex`: 1.177.293 (-35,83%) |
 | Kiểm chuẩn cấu trúc 5 bảng (`validate_project`) | `True` (0 lỗi) | Đối soát toàn vẹn khóa chính, khóa ngoại xuyên bảng và tính phi chu trình DAG bằng SQLite |
@@ -30,7 +30,7 @@ Báo cáo này trình bày thiết kế hệ thống, kết quả kiểm toán d
 **Đối chiếu dung lượng lưu trữ và liên kết sang Milestone 3:**
 - **3,89 GiB** (4.179.768.447 byte): Tổng dung lượng 75.000 tệp Parquet thuần của M2 (`elements`, `hierarchy`, `bibtex`) cộng gộp từ 5 phiên thành viên.
 - **3,93 GiB** (4.215.352.479 byte): Dung lượng thư mục `parsed/` hợp nhất toàn nhóm ở M2 (cộng thêm 35.584.032 byte của ba tệp JSON quản trị `manifest.json`, `stats.json`, `project_validation.json`).
-- **3,92 GiB** (4.207.534.396 byte, 38 phân mảnh): Dung lượng trọn bộ 6 bảng Parquet xuất bản trên Hugging Face (`papers`, `references`, `elements`, `hierarchy`, `bibtex` và bảng `predictions` gồm 162.469 dòng của Milestone 3 với kết quả LightGBM Ranker đạt trần MRR@5 = 0,6907 trên tập Test) sau khi gộp thành các phân mảnh nén Snappy.
+- **3,92 GiB** (4.209.114.060 byte, 38 phân mảnh, 39.361.068 dòng): Dung lượng trọn bộ 6 bảng Parquet xuất bản trên Hugging Face (`papers`, `references`, `elements`, `hierarchy`, `bibtex` và bảng `predictions` gồm 164.327 dòng / 5,56 MiB của Milestone 3 với kết quả LightGBM Ranker đạt MRR@5 = 0,9974 trên `|Q| = 194` cặp khớp tập Test, `CI95 [0,9953; 1,0000]`, quy đổi toàn bảng `0,3354`) sau khi gộp thành các phân mảnh nén Snappy.
 ```
 
 ## 2. Nhóm thực hiện và phân công phụ trách
