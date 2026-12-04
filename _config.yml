@@ -1,4 +1,4 @@
-title: "arXiv Harvester - Báo cáo kỹ thuật M1 & M2"
+title: "arXiv Harvester: Báo cáo kỹ thuật M1 và M2"
 author: "Nhóm arXiv Harvester (ĐHKHTN, ĐHQG-HCM)"
 copyright: "2026 - Nhóm arXiv Harvester, Nhập môn Khoa học Dữ liệu"
 
@@ -22,7 +22,7 @@ html:
   baseurl: https://nguyenquocdat06-ai.github.io/arxiv-harvester-book/
   extra_footer: |
     <div class="ah-footer-note">
-      Quy mô: 25.000 bài báo (41.498 phiên bản) trên Google Colab CPU-only |
+      Quy mô: 25.000 bài báo (41.498 phiên bản) trên Google Colab chỉ dùng CPU |
       Mã nguồn: <a href="https://github.com/NguyenQuocDat06-AI/arxiv-harvester" target="_blank" rel="noopener">arxiv-harvester</a> |
       Dữ liệu: <a href="https://huggingface.co/datasets/nquocdat06/arxiv-harvester-data" target="_blank" rel="noopener">Hugging Face (3,92 GiB)</a>
     </div>

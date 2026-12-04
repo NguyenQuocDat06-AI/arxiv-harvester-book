@@ -32,4 +32,4 @@ Danh mục tài liệu tham khảo dưới đây được trình bày theo chu�
 - Nhóm arXiv Harvester. (2026a). *arXiv Harvester: Mã nguồn thu thập đa phiên bản, phân tích cấu trúc LaTeX và khớp trích dẫn BibTeX trên 25.000 bài báo* [Kho mã nguồn]. GitHub. https://github.com/NguyenQuocDat06-AI/arxiv-harvester/tree/main
 - Nhóm arXiv Harvester. (2026b). *Bảng phân công nhiệm vụ và đóng góp của 5 thành viên*. GitHub. https://github.com/NguyenQuocDat06-AI/arxiv-harvester/blob/main/README.md#team--contributors
 - Nhóm arXiv Harvester. (2026c). *Báo cáo kỹ thuật Milestone 1 và Milestone 2 trên 25.000 bài báo* [Jupyter Book]. GitHub Pages. https://nguyenquocdat06-ai.github.io/arxiv-harvester-book/
-- Nhóm arXiv Harvester. (2026d). *arXiv Harvester Data: Bộ dữ liệu 6 bảng Parquet trên 25.000 bài báo (M1 - M3)* [Bộ dữ liệu công khai]. Hugging Face. https://huggingface.co/datasets/nquocdat06/arxiv-harvester-data
+- Nhóm arXiv Harvester. (2026d). *arXiv Harvester Data: Bộ dữ liệu 6 bảng Parquet trên 25.000 bài báo (M1 đến M3)* [Bộ dữ liệu công khai]. Hugging Face. https://huggingface.co/datasets/nquocdat06/arxiv-harvester-data

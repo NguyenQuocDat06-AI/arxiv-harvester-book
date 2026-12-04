@@ -1,7 +1,7 @@
 format: jb-book
 root: index
 parts:
-  - caption: "Phần 1: Milestone 1 - Thu thập dữ liệu"
+  - caption: "Phần 1: Milestone 1 (Thu thập dữ liệu)"
     chapters:
       - file: chapters/00_m1_overview
         title: "Tổng quan Milestone 1"
@@ -14,9 +14,9 @@ parts:
       - file: chapters/04_schema_and_data_quality
         title: "1.4. Mô hình 5 bảng và kiểm chuẩn"
       - file: chapters/05_performance_benchmark
-        title: "1.5. Hiệu năng M1 (Colab CPU)"
+        title: "1.5. Hiệu năng M1 (Colab chỉ dùng CPU)"
 
-  - caption: "Phần 2: Milestone 2 - Phân tích và chuẩn hóa"
+  - caption: "Phần 2: Milestone 2 (Phân tích và chuẩn hóa)"
     chapters:
       - file: chapters/00_m2_overview
         title: "Tổng quan Milestone 2"
@@ -25,7 +25,7 @@ parts:
       - file: chapters/07_standardization_and_deduplication
         title: "2.2. Chuẩn hóa LaTeX và khử trùng"
       - file: chapters/08_parser_benchmark
-        title: "2.3. Hiệu năng M2 (Colab CPU)"
+        title: "2.3. Hiệu năng M2 (Colab chỉ dùng CPU)"
 
   - caption: "Phần 3: Tổng hợp và phụ lục"
     chapters:
@@ -36,6 +36,6 @@ parts:
       - file: chapters/10_requirements_and_limitations
         title: "Phụ lục B: Đối chiếu yêu cầu"
       - file: chapters/13_teacher_qa
-        title: "Phụ lục C: Giải trình QA"
+        title: "Phụ lục C: Giải trình thắc mắc"
       - file: chapters/11_references
         title: "Tài liệu tham khảo"
